@@ -1,90 +1,81 @@
-<h1 align="center">WELCOME TO MY PROFILE 👋</h1>
+<h2 align="center">WELCOME TO MY PROFILE 👋</h2>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=divz12&label=Profile%20Views&color=grey&style=flat" />
+  <img src="https://img.shields.io/github/followers/divz12?label=Followers&style=flat&logo=github" />
+</p>
 
 ---
 
-# 👨‍💻 About Me
+<h3>👨‍💻 About Me</h3>
 
 Hello! I'm Diva Oryza Sativa, a Software Engineering student passionate about Web & Backend Development. I enjoy building practical web applications and exploring new technologies to create efficient digital solutions.
 
-🌱 Currently Learning: Backend Development, Laravel, MySQL, and Software Engineering practices.
-💻 Projects: Building web-based applications through academic and personal projects while solving real-world problems.
-🤝 Open To: Collaboration opportunities, technology projects, and continuous learning experiences.
-💬 Ask Me About: PHP, Laravel, and JavaScript fundamentals.
-📫 How to Reach Me: See "Connect with Me" below.
-✨ Fun Fact: I believe every project is an opportunity to learn, improve, and create meaningful solutions.
+<ul>
+<li>🌱 Currently Learning: Backend Development, Laravel, MySQL, and Software Engineering practices.</li>
+<li>💻 Projects: Building web-based applications through academic and personal projects while solving real-world problems.</li>
+<li>🤝 Open To: Collaboration opportunities, technology projects, and continuous learning experiences.</li>
+<li>💬 Ask Me About: PHP, Laravel, and JavaScript fundamentals.</li>
+<li>📫 How to Reach Me: See "Connect with Me" below.</li>
+<li>✨ Fun Fact: I believe every project is an opportunity to learn, improve, and create meaningful solutions.</li>
+</ul>
 
 ---
 
-# ⚙️ Skills & Tools
-
-### Programming Languages
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Web Development
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Database
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools & Platforms
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📊 GitHub Stats
+<h3>⚙️ Skills & Tools</h3>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=divz12&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,html,css,js,java,mysql&theme=light" />
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divz12&layout=compact&theme=tokyonight"/>
+  <img src="https://skillicons.dev/icons?i=bootstrap,git,github,vscode,figma,postman&theme=light" />
 </p>
 
 ---
 
-# 🚀 Featured Projects
+<h3>🚀 Featured Projects</h3>
+Here are some of the projects I've worked on:
 
-## 📚 Library Management System
-A web-based library management system built using Laravel and MySQL to manage books, members, borrowing, and return processes.
+<h3>📚 Library Management System</h3>
+<a href="https://github.com/divz12/perpustakaan">Library Management System</a>
+<p>Web-based library system. Built with: Laravel, Blade, JavaScript.</p>
 
-## 🔧 Calibration Management System
-A web-based calibration management system for managing calibration schedules, equipment records, and reporting processes.
+<h3>🔧 Calibration Management System</h3>
+<a href="https://github.com/divz12/sistem-kalibrasi">Calibration Management System</a>
+<p>Web-based calibration management system. Built with: Native PHP, HTML, CSS.</p>
 
 ---
 
-# 🏆 Certifications
+<h3>🏆 Certifications</h3>
 
 - Red Hat System Administration I (RH124)
 - Memulai Pemrograman Dengan C (Dicoding)
 
 ---
 
-# 🤝 Organizational Experience
+<h3>🤝 Organizational Experience</h3>
 
 ### Research and Development Staff
 Himpunan Mahasiswa Teknologi Rekayasa Perangkat Lunak
 
-- Mentor & Treasurer for UI/UX Design Training using Figma
+- Mentor for UI/UX Design Training using Figma
 - Sponsorship Staff for GENESIS Technology Competition
 - Coordinator of Mobile Legends Competition Division
 
 ---
 
-# 📫 Connect With Me
+<h3>📫 Connect With Me</h3>
 
-💼 LinkedIn  
-www.linkedin.com/in/divaoryzasativa
+<p>
+  <a href="https://www.linkedin.com/in/divaoryzasativa">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 
-📧 Email  
-divasativa.h99@gmail.com
+  <a href="https://www.instagram.com/divasativa12">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-✨ Thanks for visiting my profile! ✨
+<h4 align="center">✨ Thanks for visiting my profile! ✨</h4>
