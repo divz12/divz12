@@ -8,14 +8,13 @@
 
 <h3>👨‍💻 About Me</h3>
 
-Hello! I'm Diva Oryza Sativa, a Software Engineering student passionate about Web & Backend Development. I enjoy building practical web applications and exploring new technologies to create efficient digital solutions.
+Hello! I'm Diva Oryza Sativa, a Software Engineering student passionate about Web Developer & Designer.
 
 <ul>
-<li>🌱 Currently Learning: Backend Development, Laravel, MySQL, and Software Engineering practices.</li>
-<li>💻 Projects: Building web-based applications through academic and personal projects while solving real-world problems.</li>
+<li>🌱 I’m currently learning full-stack web development</li>
+<li>💻 Interested in Laravel, JavaScript, and modern UI/UX</li>
 <li>🤝 Open To: Collaboration opportunities, technology projects, and continuous learning experiences.</li>
-<li>💬 Ask Me About: PHP, Laravel, and JavaScript fundamentals.</li>
-<li>📫 How to Reach Me: See "Connect with Me" below.</li>
+<li>📫 Reach me at: divasativa.h99@gmail.com</li>
 <li>✨ Fun Fact: I believe every project is an opportunity to learn, improve, and create meaningful solutions.</li>
 </ul>
 
