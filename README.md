@@ -45,24 +45,6 @@ Here are some of the projects I've worked on:
 
 ---
 
-<h3>🏆 Certifications</h3>
-
-- Red Hat System Administration I (RH124)
-- Memulai Pemrograman Dengan C (Dicoding)
-
----
-
-<h3>🤝 Organizational Experience</h3>
-
-### Research and Development Staff
-Himpunan Mahasiswa Teknologi Rekayasa Perangkat Lunak
-
-- Mentor for UI/UX Design Training using Figma
-- Sponsorship Staff for GENESIS Technology Competition
-- Coordinator of Mobile Legends Competition Division
-
----
-
 <h3>📫 Connect With Me</h3>
 
 <p>
@@ -74,6 +56,15 @@ Himpunan Mahasiswa Teknologi Rekayasa Perangkat Lunak
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=divz12&show_icons=true&theme=dracula&count_private=true&hide_border=true" height="150" />
+  <img src="https://streak-stats.demolab.com?user=divz12&theme=dracula&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" height="150" />
+</div>
 
 ---
 
